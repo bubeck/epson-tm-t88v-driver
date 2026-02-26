@@ -19,6 +19,13 @@ You can install all you need on Debian GNU/Linux like distribution.
 apt update && apt install build-essential autoconf autoconf-archive automake libcups2-dev libcupsimage2-dev cups
 ```
 
+## On RHEL like
+
+You can install all you need on Red Hat Enterprise Linux like distribution (tested with RHEL-9.7).
+```
+dnf install g++ autoconf autoconf-archive automake cups-devel cups-filters-devel cups
+```
+
 # Configuration
 
 ```
